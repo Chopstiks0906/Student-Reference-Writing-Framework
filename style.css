@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    color: #333;
+
+    background: linear-gradient(
+    to bottom,
+    #ffffff,
+    #00ffff,
+    #000000 75%
+    );
+}
+
+header {
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+    margin-top: 50px;
+}
+
+main {
+    color: #000000;
+    text-align: center;
+    font-size: 18px;
+    a {
+        color: #ac0000;
+        text-decoration: none;
+    }
+    .channel-logo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #000000;
+}
+}
+
+footer {
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Hide radio buttons */
+.tabs input[type="radio"] {
+    display: none;
+}
+
+/* Style tab buttons */
+.tabs label {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: rgb(87, 87, 87);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+/* Hide all tab content */
+.tabcontent {
+    display: none;
+}
+
+/* Display selected tab */
+.tabs:has(#tab1:checked) #Tab1,
+.tabs:has(#tab2:checked) #Tab2,
+.tabs:has(#tab3:checked) #Tab3 {
+    display: block;
+}
+
+/* Highlight selected button */
+.tabs input:checked + label {
+    background-color: #000000;
+    color: #00ffff;
+}
